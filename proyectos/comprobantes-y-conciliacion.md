@@ -29,6 +29,8 @@ flowchart LR
 - **Avisa** de posibles duplicados.
 - **Genera** los vouchers y convierte dólares a pesos con el dólar observado del día.
 
+La misma aplicación lleva las facturas de venta y sus pagos en pesos y dólares, con permisos según el rol: administrador, editor o contador.
+
 ## Decisiones técnicas
 
 - **Varios modelos con reintentos.** Si un modelo de inteligencia artificial falla, el proceso reintenta y pasa al siguiente.

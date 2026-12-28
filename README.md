@@ -15,7 +15,8 @@ Llevo más de 7 años en gestión de proyectos, automatización y transformació
 | [**ElEstanteCL**](proyectos/elestantecl.md) | Sincroniza stock, precios y pedidos entre un proveedor, Shopify y Mercado Libre | Node.js, Shopify API, Mercado Libre API, Claude API, GitHub Actions | [Ver código](https://github.com/joseloresf/shopify) |
 | [**PropIA**](proyectos/propia.md) | Gestión de propiedades, contactos y contratos de arriendo para corredores, con avisos de vencimiento | React, Node.js, Express, PostgreSQL | Privado |
 | [**Finanzas en pareja**](demos/finanzas-familia/README.md) | Clasifica movimientos del banco, reparte gastos y simula ahorros. Datos ficticios | JavaScript, HTML, CSS | [Ver código](demos/finanzas-familia) |
-| **ERP agrícola e inventario** | Sistema de gestión y control de inventario para una empresa agrícola | En desarrollo | Privado (uso interno) |
+| **Aplicación de inventario** | Control de inventario para una empresa agrícola. En desarrollo | AppSheet | Privado (uso interno) |
+| **ERP agrícola** | Sistema de gestión de recursos para toda la empresa. En desarrollo | — | Privado (uso interno) |
 
 ![Demostración de conciliación con datos ficticios](capturas/conciliacion.png)
 
