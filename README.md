@@ -11,8 +11,8 @@ Llevo más de 7 años en gestión de proyectos, automatización y transformació
 
 | Proyecto | Qué resuelve | Tecnología | Código |
 |---|---|---|---|
-| [**Comprobantes y conciliación bancaria**](proyectos/comprobantes-y-conciliacion.md) | Lee comprobantes con inteligencia artificial y los concilia con el banco. En uso diario | Google Apps Script, Gemini API, AppSheet, pdf-lib | [Demostración](demos/conciliacion) |
-| **ERP para varios rubros** | Sistema de gestión de recursos (ERP) para empresas agrícolas, de inversión e inmobiliarias. Operativo, con mejoras en curso | — | Privado |
+| [**ERP para varios rubros**](proyectos/erp.md) | Reúne pagos, facturas, contratos y documentos de 11 empresas agrícolas, de inversión e inmobiliarias. Operativo | AppSheet, Google Apps Script, Google Sheets, Gemini API | Privado |
+| [**Comprobantes y conciliación bancaria**](proyectos/comprobantes-y-conciliacion.md) | Módulo del ERP que lee comprobantes con inteligencia artificial y los concilia con el banco. En uso diario | Google Apps Script, Gemini API, AppSheet, pdf-lib | [Demostración](demos/conciliacion) |
 | [**ElEstanteCL**](proyectos/elestantecl.md) | Sincroniza stock, precios y pedidos entre un proveedor, Shopify y Mercado Libre | Node.js, Shopify API, Mercado Libre API, Claude API, GitHub Actions | Privado |
 | [**PropIA**](proyectos/propia.md) | Gestión de propiedades, contactos y contratos de arriendo para corredores, con avisos de vencimiento | React, Node.js, Express, PostgreSQL | Privado |
 | [**Finanzas en pareja**](demos/finanzas-familia/README.md) | Clasifica movimientos del banco, reparte gastos y simula ahorros. Datos ficticios | JavaScript, HTML, CSS | [Ver código](demos/finanzas-familia) |

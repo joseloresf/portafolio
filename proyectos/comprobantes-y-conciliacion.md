@@ -1,6 +1,6 @@
 # Comprobantes y conciliación bancaria
 
-Sistema que lee comprobantes de pago con inteligencia artificial y los concilia con la cartola del banco, para varias empresas de un mismo grupo.
+Módulo del [ERP](erp.md) que lee comprobantes de pago con inteligencia artificial y los concilia con la cartola del banco.
 
 **Estado:** en producción, con uso diario. El código es privado. Hay una [demostración con datos ficticios](../demos/conciliacion).
 
@@ -28,8 +28,6 @@ flowchart LR
 - **Aprende** cómo nombra el banco a cada proveedor y reconoce pagos recurrentes.
 - **Avisa** de posibles duplicados.
 - **Genera** los vouchers y convierte dólares a pesos con el dólar observado del día.
-
-La misma aplicación lleva las facturas de venta y sus pagos en pesos y dólares, con permisos según el rol: administrador, editor o contador.
 
 ## Decisiones técnicas
 
