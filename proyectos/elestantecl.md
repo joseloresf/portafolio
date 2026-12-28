@@ -1,6 +1,6 @@
 # ElEstanteCL
 
-Sincronización de una tienda entre un proveedor, Shopify y Mercado Libre. [Código](https://github.com/joseloresf/shopify).
+Sincronización de una tienda entre un proveedor, Shopify y Mercado Libre. El código es privado.
 
 **Estado:** los flujos programados están en pausa desde abril de 2026.
 

@@ -12,11 +12,11 @@ Llevo más de 7 años en gestión de proyectos, automatización y transformació
 | Proyecto | Qué resuelve | Tecnología | Código |
 |---|---|---|---|
 | [**Comprobantes y conciliación bancaria**](proyectos/comprobantes-y-conciliacion.md) | Lee comprobantes con inteligencia artificial y los concilia con el banco. En uso diario | Google Apps Script, Gemini API, AppSheet, pdf-lib | [Demostración](demos/conciliacion) |
-| [**ElEstanteCL**](proyectos/elestantecl.md) | Sincroniza stock, precios y pedidos entre un proveedor, Shopify y Mercado Libre | Node.js, Shopify API, Mercado Libre API, Claude API, GitHub Actions | [Ver código](https://github.com/joseloresf/shopify) |
+| **ERP para varios rubros** | Sistema de gestión de recursos (ERP) para empresas agrícolas, de inversión e inmobiliarias. Operativo, con mejoras en curso | — | Privado |
+| [**ElEstanteCL**](proyectos/elestantecl.md) | Sincroniza stock, precios y pedidos entre un proveedor, Shopify y Mercado Libre | Node.js, Shopify API, Mercado Libre API, Claude API, GitHub Actions | Privado |
 | [**PropIA**](proyectos/propia.md) | Gestión de propiedades, contactos y contratos de arriendo para corredores, con avisos de vencimiento | React, Node.js, Express, PostgreSQL | Privado |
 | [**Finanzas en pareja**](demos/finanzas-familia/README.md) | Clasifica movimientos del banco, reparte gastos y simula ahorros. Datos ficticios | JavaScript, HTML, CSS | [Ver código](demos/finanzas-familia) |
 | **Aplicación de inventario** | Control de inventario para una empresa agrícola. En desarrollo | AppSheet | Privado (uso interno) |
-| **ERP agrícola** | Sistema de gestión de recursos para toda la empresa. En desarrollo | — | Privado (uso interno) |
 
 ![Demostración de conciliación con datos ficticios](capturas/conciliacion.png)
 
