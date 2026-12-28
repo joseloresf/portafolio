@@ -12,10 +12,10 @@ Cada empresa tiene sus propias cuentas, facturas, contratos y documentos. Regist
 
 | Área | Módulos |
 |---|---|
-| Bancos | Transferencias, cartolas y validación de cartolas |
-| Facturación | Facturas de venta y facturas de compra |
+| Bancos | Transferencias, pagos, cartolas y validación de cartolas |
+| Compras y ventas | Facturas de venta, facturas de compra y liquidaciones de fruta |
 | Contabilidad | Vouchers y balance |
-| Personas | Contratos de trabajo, contratistas y liquidaciones |
+| Personas | Contratos de trabajo y contratistas |
 | Documentos | Contratos de compra y venta, y documentos de cada empresa |
 | Administración | Control de acceso y selección de empresas visibles |
 
