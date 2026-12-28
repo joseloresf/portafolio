@@ -29,6 +29,14 @@ Puedo mostrar los proyectos privados en una entrevista, con datos de ejemplo.
 - **Desarrollo:** JavaScript, Node.js, React, PostgreSQL
 - **Inteligencia artificial:** Claude API y Gemini API; desarrollo asistido con Claude Code
 
+## Trayectoria
+
+- **Director de TI**, empresa agrícola exportadora (octubre de 2023 a hoy)
+- **Project Manager**, Macrobots (febrero de 2019 a diciembre de 2025)
+- **Ingeniería Civil Industrial**, Universidad del Desarrollo, y administración de empresas en Radboud University, Países Bajos
+
 ## Contacto
+
+[Página del portafolio](https://joseloresf.github.io/portafolio/)
 
 [LinkedIn](https://www.linkedin.com/in/jos%C3%A9lores/)
