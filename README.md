@@ -11,7 +11,7 @@ Llevo más de 7 años en gestión de proyectos, automatización y transformació
 
 | Proyecto | Qué resuelve | Tecnología | Código |
 |---|---|---|---|
-| [**ERP para varios rubros**](proyectos/erp.md) | Reúne pagos, facturas, contratos y documentos de 11 empresas agrícolas, de inversión e inmobiliarias. Operativo | AppSheet, Google Apps Script, Google Sheets, Gemini API | Privado |
+| [**ERP para varios rubros**](proyectos/erp.md) | Reúne pagos, facturas, contratos y documentos de 11 empresas de distintos rubros: agrícola, inversiones e inmobiliario. Operativo | AppSheet, Google Apps Script, Google Sheets, Gemini API | Privado |
 | [**Comprobantes y conciliación bancaria**](proyectos/comprobantes-y-conciliacion.md) | Módulo del ERP que lee comprobantes con inteligencia artificial y los concilia con el banco. En uso diario | Google Apps Script, Gemini API, AppSheet, pdf-lib | [Demostración](demos/conciliacion) |
 | [**Inventario de bodega agrícola**](proyectos/inventario.md) | Controla fitosanitarios y fertilizantes, con entradas, salidas e historial. En producción | AppSheet | [Demostración](demos/inventario) |
 | [**ElEstanteCL**](proyectos/elestantecl.md) | Sincroniza stock, precios y pedidos entre un proveedor, Shopify y Mercado Libre | Node.js, Shopify API, Mercado Libre API, Claude API, GitHub Actions | Privado |

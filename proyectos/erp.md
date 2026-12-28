@@ -1,6 +1,6 @@
 # ERP para varios rubros
 
-Sistema de gestión de recursos de la empresa (ERP) que reúne pagos, facturas, contratos y documentos de 11 empresas agrícolas, de inversión e inmobiliarias.
+Sistema de gestión de recursos de la empresa (ERP) que reúne pagos, facturas, contratos y documentos de 11 empresas de distintos rubros: agrícola, inversiones e inmobiliario.
 
 **Estado:** operativo, con mejoras en curso. El código es privado.
 
