@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Finanzas en pareja: demostración</title>
+<meta name="description" content="Demostración con datos ficticios de una aplicación para ordenar las finanzas de una pareja.">
+<link rel="stylesheet" href="../estilos.css">
+</head>
+<body>
+<p class="aviso">Demostración con datos ficticios. Las personas, los comercios y los montos son inventados.</p>
+<header class="cabecera">
+  <h1>Finanzas en pareja</h1>
+  <div class="acciones"><button id="reiniciar" type="button">Reiniciar demostración</button><a href="../../index.html">Volver al portafolio</a></div>
+</header>
+<nav role="tablist" aria-label="Secciones">
+  <button role="tab" id="tab-anio" data-vista="anio" aria-controls="vista">Año</button>
+  <button role="tab" id="tab-mes" data-vista="mes" aria-controls="vista">Mes</button>
+  <button role="tab" id="tab-movimientos" data-vista="movimientos" aria-controls="vista">Movimientos</button>
+  <button role="tab" id="tab-recortar" data-vista="recortar" aria-controls="vista">Dónde recortar</button>
+</nav>
+<main id="vista" role="tabpanel" tabindex="-1"></main>
+<script src="datos.js"></script>
+<script src="calculo.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

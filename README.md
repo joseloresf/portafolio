@@ -1,0 +1,33 @@
+# José Lores
+
+**Ingeniero Civil Industrial · Director de TI · Gestión de proyectos y automatización**
+Santiago, Chile
+
+Llevo más de 7 años en gestión de proyectos, automatización y transformación digital en banca, minería, retail y logística. Hoy dirijo el área de TI de una empresa agrícola, donde defino las prioridades y también construyo las herramientas.
+
+*Industrial engineer and IT director with 7+ years in project management, automation and digital transformation across banking, mining, retail and logistics. I set the priorities and also build the tools.*
+
+## Proyectos
+
+| Proyecto | Qué resuelve | Tecnología | Código |
+|---|---|---|---|
+| [**Comprobantes y conciliación bancaria**](proyectos/comprobantes-y-conciliacion.md) | Lee comprobantes con inteligencia artificial y los concilia con el banco. En uso diario | Google Apps Script, Gemini API, AppSheet, pdf-lib | [Demostración](demos/conciliacion) |
+| [**ElEstanteCL**](proyectos/elestantecl.md) | Sincroniza stock, precios y pedidos entre un proveedor, Shopify y Mercado Libre | Node.js, Shopify API, Mercado Libre API, Claude API, GitHub Actions | [Ver código](https://github.com/joseloresf/shopify) |
+| [**PropIA**](proyectos/propia.md) | Sistema de gestión de clientes para corretaje de propiedades, con roles y registro de auditoría | React, Node.js, Express, PostgreSQL | Privado |
+| [**Finanzas en pareja**](demos/finanzas-familia/README.md) | Clasifica movimientos del banco, reparte gastos y simula ahorros. Datos ficticios | JavaScript, HTML, CSS | [Ver código](demos/finanzas-familia) |
+| **ERP agrícola e inventario** | Sistema de gestión y control de inventario para una empresa agrícola | En desarrollo | Privado (uso interno) |
+
+![Demostración de conciliación con datos ficticios](capturas/conciliacion.png)
+
+Puedo mostrar los proyectos privados en una entrevista, con datos de ejemplo.
+
+## Con qué trabajo
+
+- **Gestión:** levantamiento de requisitos, planificación, priorización, proveedores y contratos
+- **Automatización:** Google Apps Script, AppSheet, automatización robótica de procesos (RPA)
+- **Desarrollo:** JavaScript, Node.js, React, PostgreSQL
+- **Inteligencia artificial:** Claude API y Gemini API; desarrollo asistido con Claude Code
+
+## Contacto
+
+[LinkedIn](https://www.linkedin.com/in/jos%C3%A9lores/)
