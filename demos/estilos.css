@@ -110,3 +110,16 @@ th { font-weight: 600; font-size: .92rem; color: var(--tinta-2); }
 .regla[hidden] { display: none; }
 @media (prefers-color-scheme: dark) { .ojo { color: #f0bd55; } }
 @media (max-width: 720px) { .calce { grid-template-columns: minmax(0, 1fr); } }
+
+/* Inventario */
+.bodega { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 32px 48px; align-items: start; }
+.bodega ul { list-style: none; margin: 8px 0 24px; padding: 0; }
+.bodega li button { display: flex; justify-content: space-between; gap: 16px; width: 100%; min-height: 48px; padding: 8px 12px; text-align: left; background: none; border: 0; border-bottom: 1px solid var(--linea); }
+.bodega li button[aria-pressed="true"] { background: var(--hundido); font-weight: 600; }
+.cifras .menor { font-size: 1.1rem; }
+.movimiento { display: flex; flex-wrap: wrap; gap: 12px; align-items: end; }
+.movimiento label { display: grid; gap: 4px; font-size: .92rem; flex: 1 1 120px; }
+.movimiento select, .movimiento input { width: 100%; min-height: 42px; border: 1px solid var(--linea); border-radius: 4px; background: var(--fondo); padding: 6px 10px; }
+.movimiento button { min-height: 42px; border: 0; border-radius: 4px; padding: 6px 16px; background: var(--ingreso); color: var(--fondo); }
+#mensaje:empty { display: none; }
+@media (max-width: 720px) { .bodega { grid-template-columns: minmax(0, 1fr); } }
